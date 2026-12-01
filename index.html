@@ -1,32 +1,62 @@
 
+
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>ETB KACID</title>
 <style>
 :root{--bg:#f3f5f8;--card:#fff;--ink:#172033;--muted:#667085;--line:#e5e9f0;--blue:#2563eb;--green:#16834a;--red:#d92d20}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 header{background:#101827;color:white;padding:18px max(16px,env(safe-area-inset-left));position:sticky;top:0;z-index:3}
-header h1{margin:0;font-size:21px}header small{color:#c5ccda}
-main{max-width:1000px;margin:auto;padding:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0;box-shadow:0 2px 8px #10182808}
-h2{font-size:17px;margin:0 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-label{display:block;color:var(--muted);font-size:13px;margin:8px 0 4px}input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font:inherit}
+header h1{margin:0;font-size:21px}
+header small{color:#c5ccda}
+main{max-width:1000px;margin:auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0;box-shadow:0 2px 8px #10182808}
+h2{font-size:17px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+label{display:block;color:var(--muted);font-size:13px;margin:8px 0 4px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--ink);font:inherit}
 button{border:0;border-radius:9px;padding:11px 14px;background:#e8efff;color:#1746a2;font:600 14px inherit;cursor:pointer;margin:4px 3px 4px 0;min-height:40px}
-button.primary{background:var(--blue);color:white}button.danger{background:#fee4e2;color:var(--red)}button:disabled{opacity:.45}
-nav{display:flex;gap:6px;overflow:auto;margin:10px 0}nav button{white-space:nowrap}
+button.primary{background:var(--blue);color:white}
+button.danger{background:#fee4e2;color:var(--red)}
+button:disabled{opacity:.45}
+nav{display:flex;gap:6px;overflow:auto;margin:10px 0}
+nav button{white-space:nowrap}
 nav button.active{background:#101827;color:white}
-.hidden{display:none!important}.muted{color:var(--muted)}.status{padding:10px;border-radius:9px;background:#eef4ff;margin:10px 0;white-space:pre-wrap}
-table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{padding:9px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:600}
-.tablewrap{overflow:auto}.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#edf2f7;font-size:12px}
-.day{min-width:34px;padding:7px 4px;margin:1px;font-size:12px}.p{background:#d1fadf;color:#05603a}.h{background:#fef0c7;color:#93370d}.a{background:#fee4e2;color:#b42318}
-.actions{display:flex;flex-wrap:wrap;gap:4px}.right{float:right}
-@media(prefers-color-scheme:dark){:root{--bg:#101318;--card:#1b2029;--ink:#f1f4f9;--muted:#a0a9b8;--line:#333b48}input,select,textarea{background:#111722;color:#fff}header{background:#090d14}}
+.hidden{display:none!important}
+.muted{color:var(--muted)}
+.status{padding:10px;border-radius:9px;background:#eef4ff;margin:10px 0;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{padding:9px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-weight:600}
+.tablewrap{overflow:auto}
+.pill{display:inline-block;padding:4px 8px;border-radius:20px;background:#edf2f7;font-size:12px}
+.day{min-width:34px;padding:7px 4px;margin:1px;font-size:12px}
+.p{background:#d1fadf;color:#05603a}
+.h{background:#fef0c7;color:#93370d}
+.a{background:#fee4e2;color:#b42318}
+.actions{display:flex;flex-wrap:wrap;gap:4px}
+.right{float:right}
+@media(prefers-color-scheme:dark){
+:root{--bg:#101318;--card:#1b2029;--ink:#f1f4f9;--muted:#a0a9b8;--line:#333b48}
+input,select,textarea{background:#111722;color:#fff}
+header{background:#090d14}
+}
+.modal{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}
+.modal .box{background:var(--card);color:var(--ink);border-radius:14px;padding:18px;max-width:420px;width:100%;box-shadow:0 10px 30px #0006}
+.modal .box p{margin:12px 0;font-weight:600}
 </style>
 </head>
 <body>
-<header><h1>ETB KACID</h1><small id="who">Gestion du personnel et des paiements</small></header>
+<header>
+<h1>ETB KACID</h1>
+<small id="who">Gestion du personnel et des paiements</small>
+</header>
 <main>
 <section id="login" class="card">
 <h2>Connexion</h2>
@@ -35,15 +65,7 @@ table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{p
 <div><label>Mot de passe</label><input id="password" type="password" autocomplete="current-password"></div>
 </div>
 <button class="primary" id="loginBtn">Se connecter</button>
-<button id="registerBtn">Créer un compte</button>
-<div id="loginMsg" class="status">Connectez-vous ou créez un compte. Toute nouvelle inscription doit être approuvée par l'administrateur.</div>
-</section>
-
-<section id="pending" class="card hidden">
-<h2 id="pendingTitle">Demande envoyée</h2>
-<div id="pendingMsg" class="status">Votre demande est en attente de validation par l'administrateur.</div>
-<button class="primary" id="pendingRefresh">Vérifier l'approbation</button>
-<button id="pendingLogout">Déconnexion</button>
+<div id="loginMsg" class="status">Configurez Firebase avant la première connexion.</div>
 </section>
 
 <section id="app" class="hidden">
@@ -68,10 +90,13 @@ table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{p
 <div><label>Salaire journalier</label><input id="wrate" type="number" min="0" step="0.01"></div>
 </div>
 <button class="primary" id="addWorker">Ajouter un ouvrier</button>
-<div class="tablewrap"><table>
+<button class="danger" id="delWorkerBtn">Supprimer un employé</button>
+<div class="tablewrap">
+<table>
 <thead><tr><th>Nom</th><th>Salaire / jour</th><th>Action</th></tr></thead>
 <tbody id="workerRows"></tbody>
-</table></div>
+</table>
+</div>
 </section>
 
 <section id="calendar" class="tab card hidden">
@@ -81,10 +106,12 @@ table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{p
 <div><label>Ouvrier</label><select id="calWorker"></select></div>
 </div>
 <p class="muted">Touchez chaque jour pour faire défiler : Présent → Demi-journée → Absent → Non défini.</p>
-<div class="tablewrap"><table>
+<div class="tablewrap">
+<table>
 <thead><tr id="calHead"></tr></thead>
 <tbody id="calBody"></tbody>
-</table></div>
+</table>
+</div>
 </section>
 
 <section id="advances" class="tab card hidden">
@@ -96,35 +123,34 @@ table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{p
 <div><label>Note</label><input id="advNote"></div>
 </div>
 <button class="primary" id="addAdvance">Enregistrer l'avance</button>
-<div class="tablewrap"><table>
+<div class="tablewrap">
+<table>
 <thead><tr><th>Date</th><th>Ouvrier</th><th>Montant</th><th>Note</th><th></th></tr></thead>
 <tbody id="advanceRows"></tbody>
-</table></div>
+</table>
+</div>
 </section>
 
 <section id="summary" class="tab card hidden">
 <h2>Résumé mensuel</h2>
-<label>Mois</label><input id="sumMonth" type="month">
-<div class="tablewrap"><table>
+<label>Mois</label>
+<input id="sumMonth" type="month">
+<div class="tablewrap">
+<table>
 <thead><tr><th>Ouvrier</th><th>Jours</th><th>Gagné</th><th>Avances</th><th>Reste</th></tr></thead>
 <tbody id="sumRows"></tbody>
-</table></div>
+</table>
+</div>
 </section>
 
 <section id="admin" class="tab card hidden">
 <h2>Administration des comptes</h2>
-<p>Les nouvelles inscriptions apparaissent ici. Choisissez le rôle puis acceptez ou refusez chaque demande. Les comptes déjà autorisés restent inchangés.</p>
-<h3>Demandes en attente</h3>
-<div class="tablewrap"><table>
-<thead><tr><th>E-mail</th><th>Date</th><th>Rôle à attribuer</th><th>Décision</th></tr></thead>
-<tbody id="requestRows"></tbody>
-</table></div>
-
-<h3>Comptes autorisés</h3>
+<p>Le compte administrateur principal est identifié par son UID dans les règles Firestore. Pour créer un compte, ajoutez d'abord l'utilisateur dans Firebase Authentication, puis renseignez son UID et son rôle ici.</p>
 <div class="grid">
 <div><label>UID utilisateur</label><input id="newUid"></div>
 <div><label>Adresse e-mail</label><input id="newUserEmail" type="email"></div>
-<div><label>Rôle</label>
+<div>
+<label>Rôle</label>
 <select id="newRole">
 <option value="responsable">Responsable</option>
 <option value="consultation">Consultation</option>
@@ -132,14 +158,28 @@ table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}th,td{p
 </div>
 </div>
 <button class="primary" id="saveUser">Enregistrer / modifier le rôle</button>
-<div class="tablewrap"><table>
-<thead><tr><th>E-mail</th><th>UID</th><th>Rôle</th><th>Actif</th></tr></thead>
+<div class="tablewrap">
+<table>
+<thead><tr><th>E-mail</th><th>UID</th><th>Rôle</th></tr></thead>
 <tbody id="userRows"></tbody>
-</table></div>
-<p class="muted">Limites : 10 comptes au total, dont 5 Responsables au maximum. Le contrôle côté interface aide l'administrateur, mais pour une garantie inviolable des quotas, une Cloud Function devra être ajoutée.</p>
+</table>
+</div>
+<p class="muted">Limites prévues : 5 Responsables et 10 comptes au total. La création des comptes Auth et l'application stricte des quotas doivent être contrôlées côté serveur (Cloud Functions ou procédure administrateur), pas par un simple formulaire HTML.</p>
 </section>
 </section>
 </main>
+
+<div id="delModal" class="modal hidden">
+<div class="box">
+<label>Employé</label>
+<select id="delSelect"></select>
+<p>Êtes-vous sûr de vouloir supprimer cet employé ?</p>
+<div class="actions">
+<button class="danger" id="delConfirm">Supprimer</button>
+<button id="delCancel">Annuler</button>
+</div>
+</div>
+</div>
 
 <script>
 const FB_CONFIG = {
@@ -156,8 +196,7 @@ const ADMIN_UID="YuPk8okVWHbxeQxPp7fDpaY0Bgv1";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-let auth=null,db=null,user=null,role="consultation";
-let workers=[],days=[],advances=[],users=[],requests=[],registrationInProgress=false;
+let auth=null,db=null,user=null,role="consultation",workers=[],days=[],advances=[],users=[],busy=false;
 
 const monthNow=()=>new Date().toISOString().slice(0,7);
 $("#month").value=monthNow();
@@ -169,397 +208,258 @@ function canEdit(){return role==="admin"||role==="responsable"}
 function checkConfig(){return FB_CONFIG.apiKey&&!FB_CONFIG.apiKey.includes("PASTE")&&FB_CONFIG.appId&&!FB_CONFIG.appId.includes("PASTE")}
 
 function loadSdk(){
- return new Promise((resolve,reject)=>{
-  let s=document.createElement("script");
-  s.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js";
-  s.onload=()=>{
-   let a=document.createElement("script");
-   a.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js";
-   a.onload=()=>{
-    let b=document.createElement("script");
-    b.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js";
-    b.onload=resolve;
-    b.onerror=reject;
-    document.head.append(b);
-   };
-   a.onerror=reject;
-   document.head.append(a);
-  };
-  s.onerror=reject;
-  document.head.append(s);
- });
-}
-
-function showPending(status="pending"){
- $("#login").classList.add("hidden");
- $("#app").classList.add("hidden");
- $("#pending").classList.remove("hidden");
- if(status==="rejected"){
-  $("#pendingTitle").textContent="Demande refusée";
-  $("#pendingMsg").textContent="Votre demande d'accès a été refusée par l'administrateur. Contactez-le pour plus d'informations.";
- }else{
-  $("#pendingTitle").textContent="Demande envoyée";
-  $("#pendingMsg").textContent="Votre demande est en attente de validation par l'administrateur. Vous pourrez accéder à l'application après approbation.";
- }
-}
-
-function clearData(){
- workers=[];days=[];advances=[];users=[];requests=[];
- role="consultation";
- for(const id of ["#workerRows","#advanceRows","#calHead","#calBody","#sumRows","#userRows","#requestRows"])$(id).innerHTML="";
- $("#who").textContent="Gestion du personnel et des paiements";
+return new Promise((resolve,reject)=>{
+let s=document.createElement("script");
+s.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js";
+s.onload=()=>{
+let a=document.createElement("script");
+a.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js";
+a.onload=()=>{
+let b=document.createElement("script");
+b.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js";
+b.onload=resolve;
+b.onerror=reject;
+document.head.append(b)
+};
+a.onerror=reject;
+document.head.append(a)
+};
+s.onerror=reject;
+document.head.append(s)
+})
 }
 
 async function init(){
- if(!checkConfig()){msg("Configuration Firebase manquante.");return}
- try{
-  if(!window.firebase)await loadSdk();
-  if(!firebase.apps.length)firebase.initializeApp(FB_CONFIG);
-  if(auth)return;
-  auth=firebase.auth();
-  db=firebase.firestore();
-  auth.onAuthStateChanged(async u=>{
-   if(registrationInProgress)return;
-   if(!u){
-    user=null;clearData();
-    $("#login").classList.remove("hidden");
-    $("#pending").classList.add("hidden");
-    $("#app").classList.add("hidden");
-    return;
-   }
-   user=u;
-   await loadData();
-  });
- }catch(e){msg("Erreur Firebase : "+e.message)}
+if(!checkConfig()){msg("Configuration Firebase manquante.");return}
+try{
+await loadSdk();
+firebase.initializeApp(FB_CONFIG);
+auth=firebase.auth();
+db=firebase.firestore();
+auth.onAuthStateChanged(async u=>{
+if(!u){
+user=null;
+$("#login").classList.remove("hidden");
+$("#app").classList.add("hidden");
+return
+}
+user=u;
+await loadData()
+})
+}catch(e){msg("Erreur Firebase : "+e.message)}
 }
 
 async function loadData(){
- try{
-  const p=await db.collection("users").doc(user.uid).get();
-  if(user.uid===ADMIN_UID)role="admin";
-  else if(p.exists&&p.data().active!==false)role=p.data().role||"consultation";
-  else{
-   const reqRef=db.collection("accessRequests").doc(user.uid);
-   const req=await reqRef.get();
-   if(!req.exists&&!p.exists){
-    await reqRef.set({
-     email:user.email,
-     status:"pending",
-     createdAt:firebase.firestore.FieldValue.serverTimestamp()
-    });
-    showPending("pending");
-    return;
-   }
-   if(req.exists&&req.data().status==="pending"){showPending("pending");return}
-   if(req.exists&&req.data().status==="rejected"){showPending("rejected");return}
-   await auth.signOut();
-   msg("Compte non autorisé ou désactivé.");
-   return;
-  }
+try{
+const p=await db.collection("users").doc(user.uid).get();
+if(user.uid===ADMIN_UID)role="admin";
+else if(p.exists&&p.data().active!==false)role=p.data().role||"consultation";
+else throw new Error("Compte non autorisé ou désactivé.");
 
-  $("#pending").classList.add("hidden");
-  $("#login").classList.add("hidden");
-  $("#app").classList.remove("hidden");
-  $("#role").textContent=role==="admin"?"Administrateur":role==="responsable"?"Responsable":"Consultation";
-  $("#who").textContent=user.email||"";
-  $("#notice").textContent="Données partagées • "+user.email;
-  $("#adminTab").classList.toggle("hidden",role!=="admin");
-  $("#workerForm").classList.toggle("hidden",!canEdit());
-  $("#addWorker").classList.toggle("hidden",!canEdit());
-  await refresh();
- }catch(e){
-  msg("Erreur : "+e.message);
-  await auth.signOut();
- }
+$("#login").classList.add("hidden");
+$("#app").classList.remove("hidden");
+$("#role").textContent=role==="admin"?"Administrateur":role==="responsable"?"Responsable":"Consultation";
+$("#who").textContent=user.email||"";
+$("#notice").textContent="Données partagées • "+user.email;
+$("#adminTab").classList.toggle("hidden",role!=="admin");
+$("#workerForm").classList.toggle("hidden",!canEdit());
+$("#addWorker").classList.toggle("hidden",!canEdit());
+$("#delWorkerBtn").classList.toggle("hidden",!canEdit());
+await refresh()
+}catch(e){
+await auth.signOut();
+msg(e.message)
+}
 }
 
 async function refresh(){
- const [w,d,a]=await Promise.all(["workers","attendance","advances"].map(c=>db.collection(c).get()));
- workers=w.docs.map(x=>({id:x.id,...x.data()}));
- days=d.docs.map(x=>({id:x.id,...x.data()}));
- advances=a.docs.map(x=>({id:x.id,...x.data()}));
- render();
+const [w,d,a]=await Promise.all(["workers","attendance","advances"].map(c=>db.collection(c).get()));
+workers=w.docs.map(x=>({id:x.id,...x.data()}));
+days=d.docs.map(x=>({id:x.id,...x.data()}));
+advances=a.docs.map(x=>({id:x.id,...x.data()}));
+render()
 }
 
 function render(){
- let wr=$("#workerRows");
- wr.innerHTML=workers.map(w=>`<tr><td>${esc(w.name)}</td><td>${Number(w.rate||0).toFixed(2)}</td><td>${canEdit()?`<button class="danger" data-rmw="${esc(w.id)}">Supprimer</button>`:"—"}</td></tr>`).join("");
+let wr=$("#workerRows");
+wr.innerHTML=workers.map(w=>`<tr><td>${esc(w.name)}</td><td>${Number(w.rate||0).toFixed(2)}</td><td>${canEdit()?`<button class="danger" data-rmw="${esc(w.id)}">Supprimer</button>`:"—"}</td></tr>`).join("");
 
- for(let id of ["calWorker","advWorker"]){
-  let el=$("#"+id),v=el.value;
-  el.innerHTML=workers.map(w=>`<option value="${esc(w.id)}">${esc(w.name)}</option>`).join("");
-  if(workers.some(w=>w.id===v))el.value=v;
- }
+for(let id of ["calWorker","advWorker"]){
+let el=$("#"+id),v=el.value;
+el.innerHTML=workers.map(w=>`<option value="${esc(w.id)}">${esc(w.name)}</option>`).join("");
+if(workers.some(w=>w.id===v))el.value=v
+}
 
- $("#advanceRows").innerHTML=advances.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(a=>{
-  let w=workers.find(x=>x.id===a.wid);
-  return `<tr><td>${esc(a.date)}</td><td>${esc(w?.name||"—")}</td><td>${Number(a.amount||0).toFixed(2)}</td><td>${esc(a.note||"")}</td><td>${canEdit()?`<button class="danger" data-rma="${esc(a.id)}">Supprimer</button>`:""}</td></tr>`;
- }).join("");
+$("#advanceRows").innerHTML=advances.slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(a=>{
+let w=workers.find(x=>x.id===a.wid);
+return `<tr><td>${esc(a.date)}</td><td>${esc(w?.name||"—")}</td><td>${Number(a.amount||0).toFixed(2)}</td><td>${esc(a.note||"")}</td><td>${canEdit()?`<button class="danger" data-rma="${esc(a.id)}">Supprimer</button>`:""}</td></tr>`
+}).join("");
 
- renderCalendar();
- renderSummary();
- loadUsers();
+renderCalendar();
+renderSummary();
+loadUsers()
 }
 
 function daysInMonth(m){
- let [y,mo]=m.split("-").map(Number);
- return new Date(y,mo,0).getDate();
+let [y,mo]=m.split("-").map(Number);
+return new Date(y,mo,0).getDate()
 }
 
 function dayDoc(wid,date){return days.find(x=>x.wid===wid&&x.date===date)}
 
 function renderCalendar(){
- let m=$("#month").value;
- if(!m)return;
- let n=daysInMonth(m);
- $("#calHead").innerHTML="<th>Ouvrier</th>"+Array.from({length:n},(_,i)=>`<th>${i+1}</th>`).join("");
- let wid=$("#calWorker").value;
- let list=wid?workers.filter(w=>w.id===wid):workers;
- $("#calBody").innerHTML=list.map(w=>"<tr><td>"+esc(w.name)+"</td>"+Array.from({length:n},(_,i)=>{
-  let date=m+"-"+String(i+1).padStart(2,"0");
-  let v=dayDoc(w.id,date)?.value||"";
-  let cl=v==="p"?"p":v==="h"?"h":v==="a"?"a":"";
-  return `<td><button class="day ${cl}" data-day="${esc(w.id)}|${date}">${v||"·"}</button></td>`;
- }).join("")+"</tr>").join("");
+let m=$("#month").value;
+if(!m)return;
+let n=daysInMonth(m);
+$("#calHead").innerHTML="<th>Ouvrier</th>"+Array.from({length:n},(_,i)=>`<th>${i+1}</th>`).join("");
+let wid=$("#calWorker").value;
+let list=wid?workers.filter(w=>w.id===wid):workers;
+
+$("#calBody").innerHTML=list.map(w=>"<tr><td>"+esc(w.name)+"</td>"+Array.from({length:n},(_,i)=>{
+let date=m+"-"+String(i+1).padStart(2,"0");
+let v=dayDoc(w.id,date)?.value||"";
+let cl=v==="p"?"p":v==="h"?"h":v==="a"?"a":"";
+return `<td><button class="day ${cl}" data-day="${esc(w.id)}|${date}">${v||"·"}</button></td>`
+}).join("")+"</tr>").join("")
 }
 
 function renderSummary(){
- let m=$("#sumMonth").value;
- if(!m)return;
- let start=m+"-01";
- let end=m+"-"+String(daysInMonth(m)).padStart(2,"0");
- $("#sumRows").innerHTML=workers.map(w=>{
-  let ds=days.filter(d=>d.wid===w.id&&d.date>=start&&d.date<=end);
-  let units=ds.reduce((s,d)=>s+(d.value==="p"?1:d.value==="h"?.5:0),0);
-  let earned=units*Number(w.rate||0);
-  let adv=advances.filter(a=>a.wid===w.id&&a.date>=start&&a.date<=end).reduce((s,a)=>s+Number(a.amount||0),0);
-  return `<tr><td>${esc(w.name)}</td><td>${units}</td><td>${earned.toFixed(2)}</td><td>${adv.toFixed(2)}</td><td>${(earned-adv).toFixed(2)}</td></tr>`;
- }).join("");
+let m=$("#sumMonth").value;
+if(!m)return;
+let start=m+"-01";
+let end=m+"-"+String(daysInMonth(m)).padStart(2,"0");
+
+$("#sumRows").innerHTML=workers.map(w=>{
+let ds=days.filter(d=>d.wid===w.id&&d.date>=start&&d.date<=end);
+let units=ds.reduce((s,d)=>s+(d.value==="p"?1:d.value==="h"?.5:0),0);
+let earned=units*Number(w.rate||0);
+let adv=advances.filter(a=>a.wid===w.id&&a.date>=start&&a.date<=end).reduce((s,a)=>s+Number(a.amount||0),0);
+return `<tr><td>${esc(w.name)}</td><td>${units}</td><td>${earned.toFixed(2)}</td><td>${adv.toFixed(2)}</td><td>${(earned-adv).toFixed(2)}</td></tr>`
+}).join("")
 }
 
 async function loadUsers(){
- if(role!=="admin")return;
- let [s,r]=await Promise.all([
-  db.collection("users").get(),
-  db.collection("accessRequests").get()
- ]);
- users=s.docs.map(d=>({uid:d.id,...d.data()}));
- requests=r.docs.map(d=>({uid:d.id,...d.data()}));
-
- $("#userRows").innerHTML=users.map(u=>`<tr><td>${esc(u.email||"")}</td><td>${esc(u.uid)}</td><td>${esc(u.role||"")}</td><td>${u.active===false?"Non":"Oui"}</td></tr>`).join("");
-
- const pending=requests.filter(x=>x.status==="pending");
- $("#requestRows").innerHTML=pending.length?pending.map(r=>`<tr>
- <td>${esc(r.email||"")}</td>
- <td>${r.createdAt?.toDate?r.createdAt.toDate().toLocaleString("fr-FR"):"—"}</td>
- <td><select data-reqrole="${esc(r.uid)}"><option value="consultation">Consultation</option><option value="responsable">Responsable</option></select></td>
- <td><button class="primary" data-approve="${esc(r.uid)}">Accepter</button><button class="danger" data-reject="${esc(r.uid)}">Refuser</button></td>
- </tr>`).join(""):'<tr><td colspan="4">Aucune demande en attente.</td></tr>';
-}
-
-async function registerAccount(){
- let email=$("#email").value.trim(),password=$("#password").value;
- if(!email||!password)return msg("Saisissez l'e-mail et le mot de passe.");
- if(password.length<6)return msg("Le mot de passe doit contenir au moins 6 caractères.");
- try{
-  registrationInProgress=true;
-  msg("Création du compte…");
-  const cred=await auth.createUserWithEmailAndPassword(email,password);
-  await db.collection("accessRequests").doc(cred.user.uid).set({
-   email:cred.user.email,
-   status:"pending",
-   createdAt:firebase.firestore.FieldValue.serverTimestamp()
-  });
-  user=cred.user;
-  showPending("pending");
-  msg("Demande envoyée.");
- }catch(e){
-  msg("Inscription impossible : "+e.message);
-  if(auth&&auth.currentUser){
-   try{await auth.signOut()}catch(_){}
-  }
- }finally{
-  registrationInProgress=false;
- }
-}
-
-async function decideRequest(uid,approved){
- if(role!=="admin")return;
-
- const reqRef=db.collection("accessRequests").doc(uid);
- const snap=await reqRef.get();
-
- if(!snap.exists||snap.data().status!=="pending")
-  return alert("Cette demande n'est plus en attente.");
-
- if(approved){
-  const r=document.querySelector(`[data-reqrole="${CSS.escape(uid)}"]`)?.value||"consultation";
-  const all=await db.collection("users").get();
-  const active=all.docs.filter(d=>d.data().active!==false);
-
-  // استثناء الحساب الجاري قبوله عند حساب المسؤولين
-  const responsables=active.filter(d=>d.id!==uid&&d.data().role==="responsable").length;
-
-  if(!all.docs.some(d=>d.id===uid)&&active.length>=10)
-   return alert("Limite de 10 comptes autorisés atteinte.");
-
-  if(r==="responsable"&&responsables>=5)
-   return alert("Limite de 5 Responsables atteinte.");
-
-  try{
-   const batch=db.batch();
-   const ts=firebase.firestore.FieldValue.serverTimestamp();
-
-   batch.set(db.collection("users").doc(uid),{
-    email:snap.data().email,
-    role:r,
-    active:true,
-    approvedAt:ts
-   },{merge:true});
-
-   batch.update(reqRef,{
-    status:"approved",
-    reviewedAt:ts
-   });
-
-   await batch.commit();
-   alert("Compte accepté.");
-  }catch(err){
-   alert("Échec de l'approbation : le compte n'a pas été activé. "+err.message);
-   await loadUsers();
-   return;
-  }
- }else{
-  await reqRef.update({
-   status:"rejected",
-   reviewedAt:firebase.firestore.FieldValue.serverTimestamp()
-  });
-  alert("Demande refusée.");
- }
-
- await loadUsers();
+if(role!=="admin")return;
+let s=await db.collection("users").get();
+users=s.docs.map(d=>({uid:d.id,...d.data()}));
+$("#userRows").innerHTML=users.map(u=>`<tr><td>${esc(u.email||"")}</td><td>${esc(u.uid)}</td><td>${esc(u.role||"")}</td></tr>`).join("")
 }
 
 $("#loginBtn").onclick=async()=>{
- try{
-  msg("Connexion…");
-  if(!auth){await init();if(!auth)return}
-  await auth.signInWithEmailAndPassword($("#email").value.trim(),$("#password").value);
- }catch(e){msg(e.message)}
+try{
+msg("Connexion…");
+if(!auth){await init();if(!auth)return}
+await auth.signInWithEmailAndPassword($("#email").value.trim(),$("#password").value)
+}catch(e){msg(e.message)}
 };
 
-$("#registerBtn").onclick=async()=>{
- if(!auth){await init();if(!auth)return}
- await registerAccount();
-};
-
-$("#pendingLogout").onclick=()=>auth.signOut();
-$("#pendingRefresh").onclick=async()=>{if(user)await loadData()};
 $("#logout").onclick=()=>auth.signOut();
 
 $("#addWorker").onclick=async()=>{
- if(!canEdit())return;
- let name=$("#wname").value.trim(),rate=Number($("#wrate").value);
- if(!name||rate<0||!Number.isFinite(rate))return alert("Vérifiez le nom et le salaire.");
- await db.collection("workers").add({
-  name,rate,
-  createdAt:firebase.firestore.FieldValue.serverTimestamp()
- });
- $("#wname").value="";
- $("#wrate").value="";
- await refresh();
+if(!canEdit())return;
+let name=$("#wname").value.trim(),rate=Number($("#wrate").value);
+if(!name||rate<0||!Number.isFinite(rate))return alert("Vérifiez le nom et le salaire.");
+await db.collection("workers").add({name,rate,createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+$("#wname").value="";
+$("#wrate").value="";
+await refresh()
 };
 
 $("#addAdvance").onclick=async()=>{
- if(!canEdit())return;
- let wid=$("#advWorker").value,amount=Number($("#advAmount").value),date=$("#advDate").value;
- if(!wid||amount<=0||!date)return alert("Complétez les champs.");
- await db.collection("advances").add({
-  wid,amount,date,
-  note:$("#advNote").value.trim(),
-  createdAt:firebase.firestore.FieldValue.serverTimestamp()
- });
- $("#advAmount").value="";
- $("#advNote").value="";
- await refresh();
-};
-
-$("#saveUser").onclick=async()=>{
- if(role!=="admin")return;
- let uid=$("#newUid").value.trim(),email=$("#newUserEmail").value.trim(),r=$("#newRole").value;
- if(!uid||!email)return alert("UID et e-mail obligatoires.");
-
- let s=await db.collection("users").get();
- let active=s.docs.filter(d=>d.data().active!==false);
- let responsables=active.filter(d=>d.id!==uid&&d.data().role==="responsable").length;
-
- if(r==="responsable"&&responsables>=5)return alert("Limite de 5 Responsables atteinte.");
- if(!s.docs.some(d=>d.id===uid)&&active.length>=10)return alert("Limite de 10 utilisateurs atteinte.");
-
- await db.collection("users").doc(uid).set({
-  email,role:r,active:true,
-  updatedAt:firebase.firestore.FieldValue.serverTimestamp()
- },{merge:true});
-
- $("#newUid").value="";
- $("#newUserEmail").value="";
- await loadUsers();
- alert("Rôle enregistré. Le compte doit déjà exister dans Firebase Authentication.");
+if(!canEdit())return;
+let wid=$("#advWorker").value,amount=Number($("#advAmount").value),date=$("#advDate").value;
+if(!wid||amount<=0||!date)return alert("Complétez les champs.");
+await db.collection("advances").add({wid,amount,date,note:$("#advNote").value.trim(),createdAt:firebase.firestore.FieldValue.serverTimestamp()});
+$("#advAmount").value="";
+$("#advNote").value="";
+await refresh()
 };
 
 document.addEventListener("click",async e=>{
- let b=e.target.closest("button");
- if(!b)return;
+let b=e.target.closest("button");
+if(!b)return;
 
- if(b.dataset.tab){
-  document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));
-  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("hidden",x.id!==b.dataset.tab));
- }
+if(b.dataset.tab){
+document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));
+document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("hidden",x.id!==b.dataset.tab))
+}
 
- if(b.dataset.approve)await decideRequest(b.dataset.approve,true);
- if(b.dataset.reject)await decideRequest(b.dataset.reject,false);
+if(b.dataset.day&&canEdit()){
+let [wid,date]=b.dataset.day.split("|");
+let old=dayDoc(wid,date);
+let seq=["","p","h","a"];
+let v=seq[(seq.indexOf(old?.value||"")+1)%4];
+if(old)await db.collection("attendance").doc(old.id).delete();
+if(v)await db.collection("attendance").add({wid,date,value:v,updatedBy:user.uid,updatedAt:firebase.firestore.FieldValue.serverTimestamp()});
+await refresh()
+}
 
- if(b.dataset.day&&canEdit()){
-  let [wid,date]=b.dataset.day.split("|");
-  let old=dayDoc(wid,date);
-  let seq=["","p","h","a"];
-  let v=seq[(seq.indexOf(old?.value||"")+1)%4];
+if(b.dataset.rmw&&canEdit()&&confirm("Supprimer cet ouvrier et ses données associées ?")){
+let wid=b.dataset.rmw;
+let batch=db.batch();
+for(let c of ["attendance","advances"]){
+let q=await db.collection(c).where("wid","==",wid).get();
+q.docs.forEach(d=>batch.delete(d.ref))
+}
+batch.delete(db.collection("workers").doc(wid));
+await batch.commit();
+await refresh()
+}
 
-  if(old)await db.collection("attendance").doc(old.id).delete();
-
-  if(v)await db.collection("attendance").add({
-   wid,date,value:v,updatedBy:user.uid,
-   updatedAt:firebase.firestore.FieldValue.serverTimestamp()
-  });
-
-  await refresh();
- }
-
- if(b.dataset.rmw&&canEdit()&&confirm("Supprimer cet ouvrier et ses données associées ?")){
-  let wid=b.dataset.rmw;
-  let batch=db.batch();
-
-  for(let c of ["attendance","advances"]){
-   let q=await db.collection(c).where("wid","==",wid).get();
-   q.docs.forEach(d=>batch.delete(d.ref));
-  }
-
-  batch.delete(db.collection("workers").doc(wid));
-  await batch.commit();
-  await refresh();
- }
-
- if(b.dataset.rma&&canEdit()&&confirm("Supprimer cette avance ?")){
-  await db.collection("advances").doc(b.dataset.rma).delete();
-  await refresh();
- }
+if(b.dataset.rma&&canEdit()&&confirm("Supprimer cette avance ?")){
+await db.collection("advances").doc(b.dataset.rma).delete();
+await refresh()
+}
 });
 
 $("#month").onchange=renderCalendar;
 $("#calWorker").onchange=renderCalendar;
 $("#sumMonth").onchange=renderSummary;
 
+$("#saveUser").onclick=async()=>{
+if(role!=="admin")return;
+let uid=$("#newUid").value.trim(),email=$("#newUserEmail").value.trim(),r=$("#newRole").value;
+if(!uid||!email)return alert("UID et e-mail obligatoires.");
+let s=await db.collection("users").get();
+let responsables=s.docs.filter(d=>d.id!==uid&&d.data().role==="responsable"&&d.data().active!==false).length;
+if(r==="responsable"&&responsables>=5)return alert("Limite de 5 Responsables atteinte.");
+if(s.size>=10&&!s.docs.some(d=>d.id===uid))return alert("Limite de 10 utilisateurs atteinte.");
+await db.collection("users").doc(uid).set({email,role:r,active:true,updatedAt:firebase.firestore.FieldValue.serverTimestamp()},{merge:true});
+$("#newUid").value="";
+$("#newUserEmail").value="";
+await loadUsers();
+alert("Rôle enregistré. Le compte doit déjà exister dans Firebase Authentication.")
+};
+
 init();
+
+$("#delWorkerBtn").onclick=()=>{
+if(!canEdit()||!workers.length)return;
+$("#delSelect").innerHTML=workers.map(w=>`<option value="${esc(w.id)}">${esc(w.name)}</option>`).join("");
+$("#delModal").classList.remove("hidden")
+};
+
+$("#delCancel").onclick=()=>$("#delModal").classList.add("hidden");
+
+$("#delConfirm").onclick=async()=>{
+if(!canEdit())return;
+let wid=$("#delSelect").value;
+if(!wid||!workers.some(w=>w.id===wid))return;
+let b=$("#delConfirm");
+b.disabled=true;
+try{
+let batch=db.batch();
+for(let c of ["attendance","advances"]){
+let q=await db.collection(c).where("wid","==",wid).get();
+q.docs.forEach(d=>batch.delete(d.ref))
+}
+batch.delete(db.collection("workers").doc(wid));
+await batch.commit();
+$("#delModal").classList.add("hidden");
+await refresh()
+}catch(e){alert("Erreur : "+e.message)}
+finally{b.disabled=false}
+};
 </script>
 </body>
 </html>
